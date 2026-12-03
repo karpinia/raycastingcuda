@@ -1,0 +1,10 @@
+build/
+out/
+.vs/
+.vscode/
+*.exe
+*.pdb
+*.ilk
+*.lib
+*.exp
+*.user
